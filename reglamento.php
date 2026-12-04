@@ -82,7 +82,7 @@
         <div class="container">
           <div class="row justify-content-center text-center">
             <div class="col-lg-9">
-              <h1 class="text-spacing-25 font-weight-normal title-opacity-9">Módulo 2: Políticas y Reglamentos de Estancia</h1>
+              <h1 class="text-spacing-25 font-weight-normal title-opacity-9">Políticas y Reglamentos de Estancia</h1>
               <p class="lead">Normas esenciales de estancia para proteger el ecosistema y garantizar una visita segura.</p>
               <div class="group-md group-middle offset-top-20">
                 <button type="button" id="btn-descargar-pdf" class="button button-primary button-pipaluk">

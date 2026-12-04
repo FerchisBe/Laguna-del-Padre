@@ -55,6 +55,8 @@
                       <li><a href="actividades.php">Actividades</a></li>
                       <li><a href="reglamento.php">Reglamento</a></li>
                       <li><a href="contact-us.php">Ubicación y Contacto</a></li>
+                      <li><a href="reporte-incidencias.php">Reporte de Incidencias</a></li>
+                      <li><a href="buzon-ideas.php">Buzón de Ideas y Mejoras</a></li>
                     </ul>
                     <div class="group-md group-middle justify-content-sm-start">
                       <a class="button button-lg button-primary button-ujarak" href="contact-us.php">Contáctanos</a>

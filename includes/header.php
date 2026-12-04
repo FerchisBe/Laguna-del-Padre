@@ -62,6 +62,12 @@ if (!isset($pagina_activa)) {
               <li class="rd-nav-item <?php echo ($pagina_activa === 'contacto') ? 'active' : ''; ?>">
                 <a class="rd-nav-link" href="contact-us.php">Contacto</a>
               </li>
+              <li class="rd-nav-item <?= ($pagina_activa ?? '') === 'incidencias' ? 'active' : '' ?>">
+                <a class="rd-nav-link" href="reporte-incidencias.php">Incidencias</a>
+              </li>
+              <li class="rd-nav-item <?= ($pagina_activa ?? '') === 'buzon' ? 'active' : '' ?>">
+                <a class="rd-nav-link" href="buzon-ideas.php">Buzón de Ideas</a>
+              </li>
             </ul>
           </div>
         </div>
