@@ -84,6 +84,14 @@
             <div class="col-lg-9">
               <h1 class="text-spacing-25 font-weight-normal title-opacity-9">Módulo 2: Políticas y Reglamentos de Estancia</h1>
               <p class="lead">Normas esenciales de estancia para proteger el ecosistema y garantizar una visita segura.</p>
+              <div class="group-md group-middle offset-top-20">
+                <button type="button" id="btn-descargar-pdf" class="button button-primary button-pipaluk">
+                  Descargar Reglamento (PDF)
+                </button>
+                <a class="button button-black-outline" href="docs/Reglamento.pdf" target="_blank" rel="noopener noreferrer">
+                  Ver PDF
+                </a>
+              </div>
             </div>
           </div>
 
@@ -169,7 +177,7 @@
               </div>
             </div>
           </div>
-          <br><br>
+
           <!-- Recomendaciones Activas en cuadrícula de 2 columnas -->
           <h4 class="offset-top-35">Recomendaciones Activas para el Cuidado del Ecosistema</h4>
           <div class="row row-20 offset-top-15">
@@ -214,6 +222,44 @@
         window.addEventListener('load', function () {
           var preloader = document.querySelector('.preloader');
           if (preloader) { preloader.style.display = 'none'; }
+        });
+      </script>
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          var btnDescargar = document.getElementById('btn-descargar-pdf');
+          if (!btnDescargar) return;
+
+          btnDescargar.addEventListener('click', function () {
+            var textoOriginal = btnDescargar.textContent;
+            btnDescargar.disabled = true;
+            btnDescargar.textContent = 'Descargando...';
+
+            fetch('descargar-pdf.php')
+              .then(function (response) {
+                if (!response.ok) {
+                  throw new Error('No se pudo descargar el PDF');
+                }
+                return response.blob();
+              })
+              .then(function (blob) {
+                var url = window.URL.createObjectURL(blob);
+                var a = document.createElement('a');
+                a.href = url;
+                a.download = 'Reglamento-Laguna-del-Padre.pdf';
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                window.URL.revokeObjectURL(url);
+              })
+              .catch(function (err) {
+                console.error(err);
+                alert('No se pudo iniciar la descarga del PDF. Intenta de nuevo.');
+              })
+              .finally(function () {
+                btnDescargar.disabled = false;
+                btnDescargar.textContent = textoOriginal;
+              });
+          });
         });
       </script>
     </div>
