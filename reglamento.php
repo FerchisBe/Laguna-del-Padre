@@ -12,7 +12,43 @@
     <link rel="stylesheet" href="css/bootstrap.css">
     <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/style.css">
-    <style>.ie-panel{display: none;background: #212121;padding: 10px 0;box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);clear: both;text-align:center;position: relative;z-index: 1;} html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {display: block;}</style>
+    <style>
+      .ie-panel{display: none;background: #212121;padding: 10px 0;box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);clear: both;text-align:center;position: relative;z-index: 1;} html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {display: block;}
+      .regla-card {
+        background: #ffffff;
+        border: 1px solid #dce5e8;
+        border-top: 4px solid #0e7c7b;
+        border-radius: 8px;
+        padding: 22px 24px;
+        height: 100%;
+        box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+      }
+      .regla-num {
+        display: inline-block;
+        font-size: 13px;
+        font-weight: 700;
+        color: #0e7c7b;
+        background: #e6f4f1;
+        padding: 4px 10px;
+        border-radius: 20px;
+        margin-bottom: 10px;
+      }
+      .norma-box {
+        background: #ffffff;
+        border: 1px solid #d9e2ec;
+        border-left: 4px solid #2b6cb0;
+        border-radius: 8px;
+        padding: 20px;
+        height: 100%;
+      }
+      .rec-item {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        padding: 16px 20px;
+        height: 100%;
+      }
+    </style>
   </head>
   <body>
     <div class="ie-panel"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="site/images/ie8-panel/warning_bar_0000_us.jpg" height="42" width="820" alt="Estás usando un navegador desactualizado."></a></div>
@@ -41,72 +77,132 @@
         </div>
       </section>
 
-      <!-- Módulo 2: Políticas y Reglamentos de Estancia -->
+      <!-- Módulo 2: Políticas y Reglamentos de Estancia (Tarjetas en cuadrícula + Franja visual) -->
       <section class="section section-sm section-first bg-default text-left" id="reglamento">
         <div class="container">
-          <div class="row row-50 justify-content-center align-items-xl-center">
-            <div class="col-md-10 col-lg-5 col-xl-6">
-              <img src="site/images/nosotros.jpeg" alt="Entorno de la laguna y áreas naturales" width="519" height="564"/>
-            </div>
-            <div class="col-md-10 col-lg-7 col-xl-6">
+          <div class="row justify-content-center text-center">
+            <div class="col-lg-9">
               <h1 class="text-spacing-25 font-weight-normal title-opacity-9">Módulo 2: Políticas y Reglamentos de Estancia</h1>
               <p class="lead">Normas esenciales de estancia para proteger el ecosistema y garantizar una visita segura.</p>
-              <ul class="list-marked offset-top-20">
-                <li class="offset-top-10"><strong>Prohibición de tirar basura:</strong> Queda estrictamente prohibido arrojar, abandonar o enterrar basura, envases plásticos, latas, vidrio, colillas de cigarro, bolsas o restos orgánicos en senderos, áreas verdes, zonas aledañas o el cuerpo de agua. Cada visitante es responsable de llevarse consigo sus residuos y disponer de ellos adecuadamente.</li>
-                <li class="offset-top-10"><strong>Restricción de consumo de alcohol:</strong> No se permite introducir, consumir ni comercializar bebidas alcohólicas o sustancias que alteren el orden y la convivencia dentro del espacio de la laguna y sus accesos, a fin de preservar la seguridad familiar, el carácter comunitario y el cuidado del sitio.</li>
-                <li class="offset-top-10"><strong>Respeto a zonas de fauna silvestre:</strong> Está prohibido molestar, perseguir, capturar, herir, alimentar o extraer fauna silvestre, así como alterar nidos, refugios o zonas de alimentación y descanso. Tampoco se permite invadir áreas restringidas o de protección ecológica.</li>
-                <li class="offset-top-10"><strong>Horarios de acceso:</strong> El ingreso y permanencia se rigen por los horarios establecidos para el sitio (propuesta base: 06:00 a 19:00 hrs). Respetar los horarios de apertura y cierre protege los ciclos naturales del entorno, facilita la prevención de incidentes y evita riesgos de seguridad por falta de iluminación.</li>
-                <li class="offset-top-10"><strong>Cuidado de la infraestructura y convivencia comunitaria:</strong> Se debe hacer un uso responsable de bancas, señalética, accesos y demás equipamiento, evitando rayones, golpes o daños. Asimismo, se pide moderar el volumen de música o voces y respetar a otros visitantes, caminantes y viviendas cercanas.</li>
-              </ul>
+            </div>
+          </div>
+
+          <!-- Franja panorámica del entorno -->
+          <div class="row offset-top-25">
+            <div class="col-12">
+              <div style="max-height: 280px; overflow: hidden; border-radius: 10px;">
+                <img src="site/images/image14.jpeg" alt="Entorno de la laguna y áreas naturales" style="width: 100%; height: 280px; object-fit: cover;"/>
+              </div>
+            </div>
+          </div>
+
+          <!-- Grid de normas -->
+          <div class="row row-30 offset-top-30">
+            <div class="col-md-6 col-lg-4">
+              <div class="regla-card">
+                <span class="regla-num">Norma 01</span>
+                <h5>Prohibición de tirar basura</h5>
+                <p class="offset-top-10">Queda estrictamente prohibido arrojar, abandonar o enterrar basura, envases plásticos, latas, vidrio, colillas de cigarro, bolsas o restos orgánicos en senderos, áreas verdes, zonas aledañas o el cuerpo de agua. Cada visitante es responsable de llevarse consigo sus residuos y disponer de ellos adecuadamente.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="regla-card">
+                <span class="regla-num">Norma 02</span>
+                <h5>Restricción de consumo de alcohol</h5>
+                <p class="offset-top-10">No se permite introducir, consumir ni comercializar bebidas alcohólicas o sustancias que alteren el orden y la convivencia dentro del espacio de la laguna y sus accesos, a fin de preservar la seguridad familiar, el carácter comunitario y el cuidado del sitio.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="regla-card">
+                <span class="regla-num">Norma 03</span>
+                <h5>Respeto a zonas de fauna silvestre</h5>
+                <p class="offset-top-10">Está prohibido molestar, perseguir, capturar, herir, alimentar o extraer fauna silvestre, así como alterar nidos, refugios o zonas de alimentación y descanso. Tampoco se permite invadir áreas restringidas o de protección ecológica.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="regla-card">
+                <span class="regla-num">Norma 04</span>
+                <h5>Horarios de acceso</h5>
+                <p class="offset-top-10">El ingreso y permanencia se rigen por los horarios establecidos para el sitio (propuesta base: 06:00 a 19:00 hrs). Respetar los horarios de apertura y cierre protege los ciclos naturales del entorno, facilita la prevención de incidentes y evita riesgos de seguridad por falta de iluminación.</p>
+              </div>
+            </div>
+
+            <div class="col-md-12 col-lg-6">
+              <div class="regla-card">
+                <span class="regla-num">Norma 05</span>
+                <h5>Cuidado de la infraestructura y convivencia comunitaria</h5>
+                <p class="offset-top-10">Se debe hacer un uso responsable de bancas, señalética, accesos y demás equipamiento, evitando rayones, golpes o daños. Asimismo, se pide moderar el volumen de música o voces y respetar a otros visitantes, caminantes y viviendas cercanas.</p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Módulo 3: Educación y Normativa Ambiental -->
+      <!-- Módulo 3: Educación y Normativa Ambiental (Columnas comparativas + Recomendaciones en grid) -->
       <section class="section section-sm bg-gray-4 text-left" id="normativa-ambiental">
         <div class="container">
-          <div class="row justify-content-center">
-            <div class="col-lg-10">
-              <h3>Módulo 3: Educación y Normativa Ambiental</h3>
-              <p class="lead">Fundamentos normativos y éticos para el rescate y cuidado sustentable de la laguna.</p>
+          <h3>Módulo 3: Educación y Normativa Ambiental</h3>
+          <p class="lead">Fundamentos normativos y éticos para el rescate y cuidado sustentable de la laguna.</p>
 
-              <!-- Marco Normativo y Referentes -->
-              <h4 class="offset-top-30">Marco Normativo y Referentes</h4>
-              <div class="tabs-custom tabs-horizontal tabs-line offset-top-15" id="tabs-normativa">
-                <ul class="nav nav-tabs">
-                  <li class="nav-item" role="presentation"><a class="nav-link active" href="#norm-lgeepa" data-toggle="tab">LGEEPA</a></li>
-                  <li class="nav-item" role="presentation"><a class="nav-link" href="#norm-carta" data-toggle="tab">Carta de la Tierra</a></li>
-                  <li class="nav-item" role="presentation"><a class="nav-link" href="#norm-agenda21" data-toggle="tab">Agenda 21</a></li>
-                </ul>
-                <div class="tab-content">
-                  <div class="tab-pane fade show active" id="norm-lgeepa">
-                    <p><strong>LGEEPA (Ley General del Equilibrio Ecológico y la Protección al Ambiente):</strong> Es el ordenamiento clave a nivel federal en materia ambiental en México. Sienta las bases para preservar, restaurar y mejorar el equilibrio ecológico, proteger la biodiversidad y los ecosistemas, prevenir y controlar la contaminación, y promover la participación corresponsable de las personas y comunidades en la gestión ambiental. En el sitio, respalda la protección del ecosistema lacustre, la prevención de residuos/contaminación y el rol activo de la comunidad.</p>
-                  </div>
-                  <div class="tab-pane fade" id="norm-carta">
-                    <p><strong>Carta de la Tierra:</strong> Funciona como un marco ético global que articula el respeto y cuidado de la comunidad de vida, la integridad ecológica, la justicia social y económica, la democracia, la no violencia y la paz. Aporta el sentido de responsabilidad intergeneracional: cuidar hoy la laguna para garantizar el bienestar de las futuras generaciones y de todas las formas de vida.</p>
-                  </div>
-                  <div class="tab-pane fade" id="norm-agenda21">
-                    <p><strong>Agenda 21:</strong> Programa global de acción para el desarrollo sustentable que destaca la importancia de actuar desde lo local (<em>"pensar globalmente, actuar localmente"</em>), fortaleciendo la participación comunitaria, los gobiernos locales y la educación ambiental para equilibrar el desarrollo social, la actividad económica y la protección ambiental.</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Recomendaciones Activas para el Cuidado del Ecosistema -->
-              <h4 class="offset-top-30">Recomendaciones Activas para el Cuidado del Ecosistema</h4>
-              <ul class="list-marked offset-top-15">
-                <li class="offset-top-10"><strong>Practica "no dejar rastro":</strong> Todo lo que lleves contigo (botellas, envolturas, empaques) debe regresar contigo; prioriza termos reutilizables y reduce al mínimo los plásticos desechables.</li>
-                <li class="offset-top-10"><strong>Cuida el agua y el suelo desde el primer paso:</strong> Evita derramar aceites, combustibles, detergentes, pinturas o cualquier sustancia contaminante en caminos o zonas cercanas a la laguna.</li>
-                <li class="offset-top-10"><strong>Sé un observador de bajo impacto:</strong> Mantén distancia prudente de la fauna y flora; no toques ni alimentes animales silvestres y evita arrancar plantas o alterar el suelo.</li>
-                <li class="offset-top-10"><strong>Reporta anomalías a tiempo:</strong> Si observas acumulación de basura, daños en infraestructura, fauna en riesgo o situaciones que comprometan el orden o la seguridad, utiliza el formulario de <strong>Reporte de Incidencias</strong> con la mayor precisión posible.</li>
-                <li class="offset-top-10"><strong>Multiplica la cultura ambiental:</strong> Comparte estas normas con tu familia, amistades, grupo escolar o colectivo, y promueve el respeto hacia el entorno y el Ejido de Felipe Carrillo Puerto.</li>
-              </ul>
-
-              <div class="group-md group-middle offset-top-30">
-                <a class="button button-primary button-pipaluk" href="actividades.php">Ver actividades recreativas</a>
-                <a class="button button-black-outline" href="about.php">Conocer a los dueños</a>
+          <!-- Marco Normativo en 3 columnas -->
+          <h4 class="offset-top-30">Marco Normativo y Referentes</h4>
+          <div class="row row-25 offset-top-15">
+            <div class="col-lg-4">
+              <div class="norma-box">
+                <h5>LGEEPA</h5>
+                <p class="offset-top-10"><strong>Ley General del Equilibrio Ecológico y la Protección al Ambiente:</strong> Ordenamiento clave a nivel federal en México para preservar, restaurar y mejorar el equilibrio ecológico, proteger la biodiversidad, prevenir la contaminación y promover la participación corresponsable en el ecosistema lacustre.</p>
               </div>
             </div>
+            <div class="col-lg-4">
+              <div class="norma-box">
+                <h5>Carta de la Tierra</h5>
+                <p class="offset-top-10">Marco ético global que articula el respeto y cuidado de la comunidad de vida, la integridad ecológica, la justicia social y económica, la democracia y la paz, reforzando la responsabilidad de cuidar la laguna para las futuras generaciones.</p>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="norma-box">
+                <h5>Agenda 21</h5>
+                <p class="offset-top-10">Programa global de acción para el desarrollo sustentable bajo el principio de <em>"pensar globalmente, actuar localmente"</em>, fortaleciendo la participación comunitaria y la educación ambiental para equilibrar el entorno y la convivencia.</p>
+              </div>
+            </div>
+          </div>
+          <br><br>
+          <!-- Recomendaciones Activas en cuadrícula de 2 columnas -->
+          <h4 class="offset-top-35">Recomendaciones Activas para el Cuidado del Ecosistema</h4>
+          <div class="row row-20 offset-top-15">
+            <div class="col-md-6">
+              <div class="rec-item">
+                <strong>Practica "no dejar rastro":</strong> Todo lo que lleves contigo (botellas, envolturas, empaques) debe regresar contigo; prioriza termos reutilizables y reduce al mínimo los plásticos desechables.
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="rec-item">
+                <strong>Cuida el agua y el suelo desde el primer paso:</strong> Evita derramar aceites, combustibles, detergentes, pinturas o cualquier sustancia contaminante en caminos o zonas cercanas a la laguna.
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="rec-item">
+                <strong>Sé un observador de bajo impacto:</strong> Mantén distancia prudente de la fauna y flora; no toques ni alimentes animales silvestres y evita arrancar plantas o alterar el suelo.
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="rec-item">
+                <strong>Reporta anomalías a tiempo:</strong> Si observas acumulación de basura, daños en infraestructura, fauna en riesgo o situaciones que comprometan el orden o la seguridad, utiliza el formulario de <strong>Reporte de Incidencias</strong> con la mayor precisión posible.
+              </div>
+            </div>
+            <div class="col-md-12">
+              <div class="rec-item">
+                <strong>Multiplica la cultura ambiental:</strong> Comparte estas normas con tu familia, amistades, grupo escolar o colectivo, y promueve el respeto hacia el entorno y el Ejido de Felipe Carrillo Puerto.
+              </div>
+            </div>
+          </div>
+
+          <div class="group-md group-middle offset-top-30">
+            <a class="button button-primary button-pipaluk" href="actividades.php">Ver actividades recreativas</a>
+            <a class="button button-black-outline" href="about.php">Conocer a los dueños</a>
           </div>
         </div>
       </section>
@@ -123,4 +219,3 @@
     </div>
   </body>
 </html>
-'@

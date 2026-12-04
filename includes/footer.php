@@ -23,7 +23,7 @@
                       <li>
                         <div class="unit">
                           <div class="unit-left"><span class="icon fa fa-location-arrow"></span></div>
-                          <div class="unit-body"><a class="link-location" href="contact-us.php">Felipe Carrillo Puerto, Quintana Roo, México</a></div>
+                          <div class="unit-body"><a class="link-location" href="https://www.google.com/maps/@19.6066347,-87.9884666,210m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D">Felipe Carrillo Puerto, Quintana Roo, México</a></div>
                         </div>
                       </li>
                     </ul>

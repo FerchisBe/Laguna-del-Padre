@@ -73,6 +73,10 @@
               <h3>Horarios y Ubicación</h3>
               <p class="offset-top-15"><strong>Horario de visita:</strong> Lunes a Domingo de 9:00 am a 5:00 pm (revisa el <a href="reglamento.php">Reglamento</a> para normas de estancia).</p>
               <p class="offset-top-10"><strong>Ubicación:</strong> Cam. Carrillo Puerto - Sian Ka'an, 77133 Q.R. (19.607137, -87.987918)</p>
+              <p class="offset-top-10">
+                <strong>Google Maps:</strong>
+                <a href="https://www.google.com/maps/@19.6066347,-87.9884666,210m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Ver ubicación en Google Maps</a>
+              </p>
               <p class="offset-top-10"><strong>Teléfono / Contacto:</strong> ...</p>
             </div>
             <div class="col-lg-6">

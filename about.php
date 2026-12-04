@@ -50,7 +50,7 @@
             </div>
             <div class="col-md-10 col-lg-7 col-xl-6">
               <h1 class="text-spacing-25 font-weight-normal title-opacity-9">Dueños y Encargados de la Laguna</h1>
-              <p class="lead">[Espacio editable: Título o introducción breve de los propietarios / administración]</p>
+              <p class="lead">Propietarios / administración</p>
               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet.</p>
               <p class="offset-top-15">Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
               <div class="group-md group-middle offset-top-25">
@@ -70,7 +70,7 @@
               <article class="box-icon-classic">
                 <div class="unit box-icon-classic-body flex-column text-center">
                   <div class="unit-body">
-                    <h5 class="box-icon-classic-title">[Nombre del Dueño / Encargado 1]</h5>
+                    <h5 class="box-icon-classic-title">Historia</h5>
                     <p class="box-icon-classic-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada.</p>
                   </div>
                 </div>
@@ -80,7 +80,7 @@
               <article class="box-icon-classic">
                 <div class="unit box-icon-classic-body flex-column text-center">
                   <div class="unit-body">
-                    <h5 class="box-icon-classic-title">[Nombre del Dueño / Encargado 2]</h5>
+                    <h5 class="box-icon-classic-title">Personal</h5>
                     <p class="box-icon-classic-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis.</p>
                   </div>
                 </div>
@@ -90,7 +90,7 @@
               <article class="box-icon-classic">
                 <div class="unit box-icon-classic-body flex-column text-center">
                   <div class="unit-body">
-                    <h5 class="box-icon-classic-title">[Administración / Equipo Local]</h5>
+                    <h5 class="box-icon-classic-title">Administración / Equipo Local</h5>
                     <p class="box-icon-classic-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse urna nibh, viverra non, semper suscipit, posuere a, pede.</p>
                   </div>
                 </div>
